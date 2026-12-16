@@ -7,7 +7,7 @@ Tiền tệ: VND. Thời gian: giờ Việt Nam (UTC+7), trừ khi ghi chú khá
 ## Danh sách bảng
 
 | File | Mô tả |
-|---|---|---|
+|---|---|
 | `branches.csv` | Chi nhánh |
 | `products.csv` | Menu, giá size M, giá vốn |
 | `price_history.csv` | Lịch sử giá theo ngày hiệu lực |
