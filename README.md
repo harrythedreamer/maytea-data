@@ -1,25 +1,24 @@
 # Dataset Mây Tea
 
 Chuỗi trà sữa giả lập **Mây Tea**: 20 chi nhánh ở Hồ Chí Minh, Hà Nội, Đà Nẵng, dữ liệu từ 01/01/2025 đến 30/11/2026.
-Toàn bộ là dữ liệu giả lập phục vụ học tập.
 
 Tiền tệ: VND. Thời gian: giờ Việt Nam (UTC+7), trừ khi ghi chú khác.
 
 ## Danh sách bảng
 
-| File | Mô tả | Dùng ở buổi |
+| File | Mô tả |
 |---|---|---|
-| `branches.csv` | Chi nhánh | Mọi buổi |
-| `products.csv` | Menu, giá size M, giá vốn | B3, B8 |
-| `price_history.csv` | Lịch sử giá theo ngày hiệu lực | B3 |
-| `customers.csv` | Khách hàng thành viên | B5 |
-| `orders.parquet` | Đơn hàng | Mọi buổi |
-| `order_items.parquet` | Chi tiết từng dòng sản phẩm trong đơn | B3, B5, B8 |
-| `app_events.parquet` | Log hành vi trên app, 09–11/2026 | B5, B9 |
-| `marketing_spend.csv` | Chi phí quảng cáo và đăng ký mới theo ngày, kênh | B8 |
-| `ab_test_checkout.csv` | Kết quả A/B test khuyến mãi trên app, 09/2026 | B7 |
-| `voucher_campaign.csv` | Chiến dịch voucher và tỷ lệ mua lại | B6 |
-| `orders_dirty_2026_10.csv` | Đơn tháng 10/2026 xuất thô từ nhiều hệ thống, **chưa làm sạch** | B2 |
+| `branches.csv` | Chi nhánh |
+| `products.csv` | Menu, giá size M, giá vốn |
+| `price_history.csv` | Lịch sử giá theo ngày hiệu lực |
+| `customers.csv` | Khách hàng thành viên |
+| `orders.parquet` | Đơn hàng |
+| `order_items.parquet` | Chi tiết từng dòng sản phẩm trong đơn |
+| `app_events.parquet` | Log hành vi trên app, 09–11/2026 |
+| `marketing_spend.csv` | Chi phí quảng cáo và đăng ký mới theo ngày, kênh |
+| `ab_test_checkout.csv` | Kết quả A/B test khuyến mãi trên app, 09/2026 |
+| `voucher_campaign.csv` | Chiến dịch voucher và tỷ lệ mua lại |
+| `orders_dirty_2026_10.csv` | Đơn tháng 10/2026 xuất thô từ nhiều hệ thống, **chưa làm sạch** |
 
 ## Cột chính
 
