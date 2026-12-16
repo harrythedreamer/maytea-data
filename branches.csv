@@ -1,0 +1,21 @@
+﻿branch_id,branch_name,city,district,store_type,open_date,seats
+MT01,Mây Tea Nguyễn Huệ,Hồ Chí Minh,Quận 1,Flagship,2023-05-01,60
+MT02,Mây Tea Lê Văn Sỹ,Hồ Chí Minh,Quận 3,Standard,2023-08-15,30
+MT03,Mây Tea Phan Xích Long,Hồ Chí Minh,Phú Nhuận,Standard,2023-11-01,30
+MT04,Mây Tea Sư Vạn Hạnh,Hồ Chí Minh,Quận 10,Standard,2024-01-10,30
+MT05,Mây Tea Thảo Điền,Hồ Chí Minh,TP Thủ Đức,Standard,2024-03-01,30
+MT06,Mây Tea Phạm Văn Đồng,Hồ Chí Minh,TP Thủ Đức,Standard,2025-09-01,30
+MT07,Mây Tea Quang Trung,Hồ Chí Minh,Gò Vấp,Standard,2024-04-20,30
+MT08,Mây Tea Cộng Hòa,Hồ Chí Minh,Tân Bình,Standard,2024-05-15,30
+MT09,Mây Tea Nguyễn Thị Thập,Hồ Chí Minh,Quận 7,Standard,2024-06-01,30
+MT10,Mây Tea Hậu Giang,Hồ Chí Minh,Quận 6,Kiosk,2024-07-01,0
+MT11,Mây Tea Ba Tháng Hai,Hồ Chí Minh,Quận 10,Kiosk,2024-08-01,0
+MT12,Mây Tea Bình Thạnh,Hồ Chí Minh,Bình Thạnh,Kiosk,2024-09-01,0
+MT13,Mây Tea Hồ Gươm,Hà Nội,Hoàn Kiếm,Flagship,2024-02-01,60
+MT14,Mây Tea Cầu Giấy,Hà Nội,Cầu Giấy,Standard,2024-05-01,30
+MT15,Mây Tea Kim Mã,Hà Nội,Ba Đình,Standard,2024-07-15,30
+MT16,Mây Tea Times City,Hà Nội,Hai Bà Trưng,Kiosk,2024-10-01,0
+MT17,Mây Tea Mỹ Đình,Hà Nội,Nam Từ Liêm,Standard,2026-06-15,30
+MT18,Mây Tea Bạch Đằng,Đà Nẵng,Hải Châu,Standard,2024-06-01,30
+MT19,Mây Tea Nguyễn Văn Linh,Đà Nẵng,Thanh Khê,Kiosk,2024-09-15,0
+MT20,Mây Tea Mỹ Khê,Đà Nẵng,Sơn Trà,Kiosk,2024-12-01,0

@@ -1,0 +1,23 @@
+﻿product_id,product_name,category,price_M,unit_cost_M,has_size_L,is_active,note
+P01,Trà sữa Mây,Trà sữa,35000,11000,True,True,
+P02,Trà sữa trân châu đường đen,Trà sữa,42000,13500,True,True,
+P03,Trà sữa ô long,Trà sữa,39000,12000,True,True,
+P04,Trà sữa matcha,Trà sữa,45000,15000,True,True,
+P05,Trà sữa khoai môn,Trà sữa,42000,13500,True,True,
+P06,Trà đào cam sả,Trà trái cây,39000,12500,True,True,
+P07,Trà vải,Trà trái cây,39000,12500,True,True,
+P08,Trà chanh dây,Trà trái cây,35000,10500,True,True,
+P09,Trà dâu tằm,Trà trái cây,42000,14000,True,True,
+P10,Cà phê sữa đá,Cà phê,29000,8000,True,True,
+P11,Bạc xỉu,Cà phê,32000,9000,True,True,
+P12,Cà phê muối,Cà phê,39000,11000,True,True,
+P13,Matcha đá xay,Đá xay,49000,17000,True,True,
+P14,Cookie đá xay,Đá xay,49000,17500,True,True,
+P15,Sữa chua dâu,Sữa chua,42000,14000,True,True,
+P16,Trân châu trắng,Topping,8000,2000,False,True,
+P17,Thạch phô mai,Topping,10000,3000,False,True,
+P18,Kem cheese,Topping,12000,4000,False,True,
+P19,Pudding trứng,Topping,8000,2500,False,True,
+P20,Bánh flan,Bánh,20000,7000,False,True,
+P21,Croissant bơ,Bánh,30000,11000,False,False,Ngừng bán
+P22,Trà sữa hạt dẻ (mùa đông),Trà sữa,49000,16000,True,True,Món theo mùa
